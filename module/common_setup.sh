@@ -6,9 +6,7 @@ LIST=$MODPATH/app_replace_list.txt
 [ -f "$MODPATH/custom.app_replace_list.txt" ] && LIST=$MODPATH/custom.app_replace_list.txt
 for APP in $(grep -v '^#' $LIST); do
     if [ -e "$APP" ]; then
-        PREFIX=
-        HIDECFG=
-        PKGNAME=
+        unset PREFIX APK PKGNAME HIDECFG
         case $APP in
             /system/*) ;;
             *) PREFIX=/system;;
