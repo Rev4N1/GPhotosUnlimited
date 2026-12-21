@@ -63,6 +63,7 @@ if [ "$DIR" = /data/adb/modules/unlimitedphotos -o "$DIR" = /data/adb/modules_up
   mkdir -p $DIR;
 fi;
 cd "$DIR";
+rm -f PIXEL_*;
 
 item "Selecting random Pixel (2016) device ...";
 if [ "$((RANDOM % 2))" = 0 ]; then
