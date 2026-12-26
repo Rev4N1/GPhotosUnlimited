@@ -27,7 +27,7 @@ sh $MODPATH/autofgp.sh || exit 1
 echo -e "\nDone!"
 
 # warn since APatch's implementation automatically closes if successful
-if [ "$APATCH" = "true" ] && [ "$MMRL" != "true" ]; then
+if [ "$APATCH" = "true" ] && [ "$MMRL" != "true" ] && [ "$STINGERLAB" != "true" ]; then
     echo -e "\nClosing dialog in 20 seconds ..."
     sleep 20
 fi
